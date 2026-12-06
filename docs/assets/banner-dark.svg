@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Packet Tracer MCP">
+  <defs>
+    <clipPath id="clip-ptmcp-dark">
+      <rect x="0.5" y="0.5" width="1279" height="319" rx="14"/>
+    </clipPath>
+    <pattern id="grid-ptmcp-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow-ptmcp-dark" cx="78%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentbar-ptmcp-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip-ptmcp-dark)">
+    <rect width="1280" height="320" fill="#0d1117"/>
+    <rect width="1280" height="320" fill="url(#grid-ptmcp-dark)"/>
+    <rect width="1280" height="320" fill="url(#glow-ptmcp-dark)"/>
+    <!-- Top accent line -->
+    <rect x="0" y="0" width="1280" height="3" fill="url(#accentbar-ptmcp-dark)"/>
+    <!-- Left subtle vertical index rule -->
+    <line x1="28" y1="32" x2="28" y2="288" stroke="#262c36" stroke-width="1"/>
+    <rect x="26" y="42" width="4" height="24" rx="2" fill="#14b8a6"/>
+
+    <!-- Subtle right technical divider -->
+    <line x1="726" y1="28" x2="726" y2="292" stroke="#262c36" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- Eyebrow row -->
+    <circle cx="64" cy="49" r="3.5" fill="#14b8a6"/>
+    <text x="76" y="53" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#14b8a6">MODEL CONTEXT PROTOCOL // CISCO PACKET TRACER</text>
+    <text x="698" y="53" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="0.8" fill="#6e7681">87 TOOLS · PT 9.0.1</text>
+    
+
+    <!-- Title & Subtitle -->
+        <text x="58" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8" fill="#f0f6fc">Packet Tracer MCP</text>
+        <text x="58" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8b949e">Local stdio MCP server with 87 tools to build topologies, configure IOS,</text>
+    <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8b949e">verify connectivity, complete .pka labs and keep verified working copies.</text>
+
+    <!-- Metadata pills -->
+    <rect x="58" y="250" width="81" height="26" rx="5" fill="#14b8a6" fill-opacity="0.12" stroke="#14b8a6" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="98.5" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4" fill="#14b8a6">87 TOOLS</text>
+  <rect x="149" y="250" width="67" height="26" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="182.5" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#c9d1d9">PYTHON</text>
+  <rect x="226" y="250" width="96" height="26" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="274.0" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#c9d1d9">IPC :39000</text>
+  <rect x="332" y="250" width="103" height="26" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="383.5" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#c9d1d9">WINDOWS X64</text>
+  <rect x="445" y="250" width="56" height="26" rx="5" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="473.0" y="267" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="0.3" fill="#c9d1d9">MIT</text>
+
+    <!-- Custom vector artwork (x: 748..1244, y: 24..296) -->
+    
+    <g>
+      <rect x="754" y="34" width="484" height="252" rx="10" fill="#161b22" stroke="#363e4a" stroke-width="1"/>
+      <text x="774" y="59" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#14b8a6">TOPOLOGY // MCP STDIO &lt;-&gt; CISCO IPC :39000</text>
+      <line x1="754" y1="70" x2="1238" y2="70" stroke="#262c36" stroke-width="1"/>
+
+      <!-- Links -->
+      <line x1="876" y1="158" x2="958" y2="158" stroke="#14b8a6" stroke-width="2"/>
+      <line x1="1032" y1="158" x2="1114" y2="114" stroke="#38bdf8" stroke-width="1.6"/>
+      <line x1="1032" y1="158" x2="1114" y2="158" stroke="#14b8a6" stroke-width="1.6"/>
+      <line x1="1032" y1="158" x2="1114" y2="202" stroke="#38bdf8" stroke-width="1.6"/>
+      <circle cx="917" cy="158" r="3" fill="#14b8a6"/>
+
+      <!-- MCP Client box -->
+      <rect x="774" y="122" width="102" height="72" rx="8" fill="#0d1117" stroke="#14b8a6" stroke-width="1.4"/>
+      <text x="825" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#14b8a6">MCP CLIENT</text>
+      <text x="825" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#c9d1d9">87 tools</text>
+      <text x="825" y="182" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#6e7681">JSON-RPC</text>
+
+      <!-- Port label -->
+      <rect x="891" y="129" width="52" height="19" rx="4" fill="#1c222b" stroke="#262c36" stroke-width="1"/>
+      <text x="917" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9" fill="#8b949e">:39000</text>
+
+      <!-- Router cylinder icon -->
+      <circle cx="995" cy="158" r="37" fill="#0d1117" stroke="#38bdf8" stroke-width="1.8"/>
+      <circle cx="995" cy="158" r="28" fill="#14b8a6" fill-opacity="0.12"/>
+      <!-- Router cross arrows -->
+      <path d="M 979 148 L 990 148 M 986 144 L 990 148 L 986 152" stroke="#14b8a6" stroke-width="1.6" fill="none"/>
+      <path d="M 1011 168 L 1000 168 M 1004 164 L 1000 168 L 1004 172" stroke="#14b8a6" stroke-width="1.6" fill="none"/>
+      <path d="M 990 168 L 979 168 M 983 164 L 979 168 L 983 172" stroke="#38bdf8" stroke-width="1.6" fill="none"/>
+      <path d="M 1000 148 L 1011 148 M 1007 144 L 1011 148 L 1007 152" stroke="#38bdf8" stroke-width="1.6" fill="none"/>
+      <text x="995" y="212" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#c9d1d9">pktctl 0.2.2</text>
+
+      <!-- Right endpoint cards -->
+      <rect x="1114" y="96" width="104" height="36" rx="6" fill="#0d1117" stroke="#363e4a" stroke-width="1"/>
+      <circle cx="1128" cy="114" r="3.5" fill="#38bdf8"/>
+      <text x="1139" y="112" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#f0f6fc">R1 / Core</text>
+      <text x="1139" y="124" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#6e7681">IOS · OSPF</text>
+
+      <rect x="1114" y="140" width="104" height="36" rx="6" fill="#0d1117" stroke="#363e4a" stroke-width="1"/>
+      <circle cx="1128" cy="158" r="3.5" fill="#14b8a6"/>
+      <text x="1139" y="156" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#f0f6fc">SW1 / VLAN</text>
+      <text x="1139" y="168" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#6e7681">Trunk · STP</text>
+
+      <rect x="1114" y="184" width="104" height="36" rx="6" fill="#0d1117" stroke="#363e4a" stroke-width="1"/>
+      <circle cx="1128" cy="202" r="3.5" fill="#38bdf8"/>
+      <text x="1139" y="200" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#f0f6fc">PC / .pka</text>
+      <text x="1139" y="212" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" fill="#6e7681">Ping · Verify</text>
+
+      <!-- Bottom status bar -->
+      <rect x="774" y="242" width="444" height="28" rx="5" fill="#0d1117" stroke="#262c36" stroke-width="1"/>
+      <circle cx="790" cy="256" r="3.5" fill="#14b8a6"/>
+      <text x="802" y="260" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8b949e">status -&gt; connected: true  |  safe working copies  |  tp_rapport</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="14" fill="none" stroke="#262c36" stroke-width="1"/>
+</svg>
